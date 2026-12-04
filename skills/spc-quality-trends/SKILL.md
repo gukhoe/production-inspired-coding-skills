@@ -1,8 +1,8 @@
 ---
 name: spc-quality-trends
-description: Use for repeated comparable builds or reviews to detect sustained quality drift and distinguish it from model, task or environment changes.
+description: Use when a series of comparable builds or reviews may show drift in defect escapes, false passes, retries or repair time.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Spc Quality Trends
 
@@ -13,3 +13,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+Weekly failures increase after a runner upgrade. Group observations by runner version and task mix, then plot the comparable series. Record insufficient observations if the available groups cannot support a drift judgment.

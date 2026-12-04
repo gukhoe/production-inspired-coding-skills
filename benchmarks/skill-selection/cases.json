@@ -1,0 +1,18 @@
+[
+  ["standard-work", "Add a command-line flag with the documented default, check the output and hand the change back to the maintainer."],
+  ["sor-requirements", "Before coding the usage bill, settle whether to round each event or only the final amount."],
+  ["pfmea-risk", "We are designing a new reservation workflow. What could go wrong if a worker disappears and which safeguard should we challenge first?"],
+  ["poka-yoke", "A delayed edit overwrites a newer address. Make that stale update impossible at save time."],
+  ["control-plan", "Only the CSV quoting code changed. Which prior CI results can we reuse and which checks need another run?"],
+  ["msa-test-reliability", "I made the sort return its input unchanged and the test still passed. Can this test detect a wrong result?"],
+  ["eight-d-root-cause", "The same rounding defect escaped again. Trace how it happened and why the existing check missed it."],
+  ["andon-jidoka", "The integrity gate just failed halfway through the promotion. Decide what has to stop and what would permit resuming."],
+  ["containment", "Last week's released build wrote truncated reports for some customers. Bound the affected population and downstream copies."],
+  ["ecn-change-control", "Old consumers still read our event schema. Review compatibility and rollback before changing a required field."],
+  ["first-article", "Before distributing the generated configuration to 60 services, qualify representative variants."],
+  ["apqp-stage-gates", "Design, integration and operations each receive an output from the previous stage. Define what each owner accepts."],
+  ["ppap-release-evidence", "The candidate archive exists. Show reviewers which exact artifact was installed and how recovery was verified."],
+  ["kanban-wip", "Three contributors have queued edits to the same module. Assign ownership and decide who integrates their changes."],
+  ["line-balancing", "Our pipeline spends most wall time waiting between stages. Find the constrained stage and measure elapsed time after a change."],
+  ["spc-quality-trends", "Across successive builds the false-pass rate looks higher. Check whether the task mix explains the trend."]
+]

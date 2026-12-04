@@ -1,8 +1,8 @@
 ---
 name: standard-work
-description: Use for a coding task that needs a repeatable inspect-change-verify handoff; keep small edits proportionate.
+description: Use for a routine coding change with a known expected output, such as adding an option while preserving the default. Follow the change from inspection through verification and maintainer handoff.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Standard Work
 
@@ -13,3 +13,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+Add a delimiter option to an existing exporter. Inspect its callers, check the default comma output and one requested delimiter, then report the changed behavior and the two observations.

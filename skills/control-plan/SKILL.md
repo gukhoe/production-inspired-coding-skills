@@ -1,8 +1,8 @@
 ---
 name: control-plan
-description: Use when selecting or reusing verification after source, dependency, configuration or environment changes; also for short recurring CI checks.
+description: Use when choosing which checks to run after a change, which earlier results can be reused, or what a recurring CI check should do on failure.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Control Plan
 
@@ -13,3 +13,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+A date parser changed but the formatter did not. Trace the parser into the importer, select a leap-day case and an invalid date at that boundary, and record which dependent checks the change invalidated.

@@ -1,8 +1,8 @@
 ---
 name: containment
-description: Use when a defect may affect users, data or downstream artifacts and its spread must be bounded before a permanent correction.
+description: Use when an existing defect may already affect other users, records or released artifacts and the affected population needs to be bounded.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Containment
 
@@ -13,3 +13,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+A released exporter drops the last row of some files. Identify affected versions and jobs, compare an affected file with an adjacent unaffected file and record which downstream recipients still need checking.

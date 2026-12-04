@@ -1,8 +1,8 @@
 ---
 name: apqp-stage-gates
-description: Use for higher-risk multi-stage delivery where design, implementation, verification and release handoffs need explicit evidence and unresolved-exception review.
+description: Use when planning or reviewing a multi-stage delivery where one team or component must accept another stage’s output before work advances.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Apqp Stage Gates
 
@@ -13,3 +13,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+For a staged import replacement, name the owner receiving the parsed records and the acceptance check at that handoff. Record an unresolved encoding exception at the design gate before scheduling data migration.

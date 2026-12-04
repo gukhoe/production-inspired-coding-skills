@@ -1,8 +1,8 @@
 ---
 name: eight-d-root-cause
-description: Use for reproduced or recurring failures to separate occurrence cause from the reason existing checks let the defect escape.
+description: Use after a defect recurs or can be reproduced to explain both how it happened and which existing check allowed it through.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Eight D Root Cause
 
@@ -14,3 +14,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+A retry duplicates an invoice. Trace one request ID across persistence and acknowledgement, replay the interruption, and inspect why the old test accepted two writes. Verify the repair on redelivery and on a distinct valid invoice.

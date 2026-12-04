@@ -1,6 +1,6 @@
 # Manufacturing Process Control for AI Coding
 
-16 independently installable v2 Agent Skills, each with a blank Markdown form and portable JSON record under assets/. Activate only relevant skills. Original supplied texts remain in the source ZIP; historical experiment results apply to those originals, not automatically to v2.
+16 independently installable v2.1 Agent Skills, each with a software example, a blank Markdown form and a portable JSON record under assets/. Original supplied texts remain in the source ZIP. For overlapping tasks, use the [decision table and selection comparison](../docs/SKILL_COMPARISON.md).
 
 ## Recommended routing
 - Repeatable coding workflow: standard-work, scaled to the task; control-plan when checks need selection.

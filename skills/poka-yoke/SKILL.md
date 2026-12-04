@@ -1,8 +1,8 @@
 ---
 name: poka-yoke
-description: Use when an invalid input, unsafe mutation or recurring operator error can be prevented at the actual code boundary.
+description: Use when a known invalid action can be prevented in code, such as a duplicate write, an invalid transition or a stale update.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Poka Yoke
 
@@ -13,3 +13,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+Guard an update with its expected revision. Submit two updates based on the same revision and inspect persisted state after the second. A fresh update using the new revision must still succeed.

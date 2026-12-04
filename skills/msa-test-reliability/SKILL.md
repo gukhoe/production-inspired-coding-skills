@@ -1,8 +1,8 @@
 ---
 name: msa-test-reliability
-description: Use for flaky tests, conflicting AI reviews, weak oracles or suspected false passes; measure the inspection system before trusting its verdict.
+description: Use when a test stays green after a known defect, changes verdict on the same input, or reviewers disagree on a labeled case.
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 # Msa Test Reliability
 
@@ -14,3 +14,7 @@ metadata:
 ## Output and evidence
 
 Use [the blank output form](assets/output-template.md) for this workflow and [the portable record](assets/review-record.json) when transferring it to the auditor. Fill only observed facts; link raw evidence rather than copying logs into the conversation. A completed form is a document, not execution evidence or an automatic supported score.
+
+## Example
+
+A checksum test passes even when the comparison is disabled. First run a valid fixture through the entire path. Change only the expected checksum and verify the failure identifies the mismatch. An unrelated setup failure leaves detection unverified.
